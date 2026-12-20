@@ -1,0 +1,42 @@
+[
+  {
+    "file": "samples/MNG_1337.jpg",
+    "image_id": "MNG_1337",
+    "label": "mange_reported",
+    "species": "Canis latrans",
+    "license": "cc-by",
+    "attribution": "(c) James Rogers, some rights reserved (CC BY)",
+    "observation_page": "https://www.inaturalist.org/observations/368811078",
+    "note": "clear example from the study data (chosen to show a high or low score)"
+  },
+  {
+    "file": "samples/MNG_1105.jpg",
+    "image_id": "MNG_1105",
+    "label": "mange_reported",
+    "species": "Canis latrans",
+    "license": "cc-by",
+    "attribution": "(c) Garth Harwood, some rights reserved (CC BY)",
+    "observation_page": "https://www.inaturalist.org/observations/108042425",
+    "note": "clear example from the study data (chosen to show a high or low score)"
+  },
+  {
+    "file": "samples/MNG_0608.jpg",
+    "image_id": "MNG_0608",
+    "label": "control_unlabelled",
+    "species": "Vulpes vulpes",
+    "license": "cc-by",
+    "attribution": "(c) beth_tracks, some rights reserved (CC BY)",
+    "observation_page": "https://www.inaturalist.org/observations/16858983",
+    "note": "clear example from the study data (chosen to show a high or low score)"
+  },
+  {
+    "file": "samples/MNG_0006.jpg",
+    "image_id": "MNG_0006",
+    "label": "control_unlabelled",
+    "species": "Canis latrans",
+    "license": "cc-by",
+    "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+    "observation_page": "https://www.inaturalist.org/observations/37158513",
+    "note": "clear example from the study data (chosen to show a high or low score)"
+  }
+]

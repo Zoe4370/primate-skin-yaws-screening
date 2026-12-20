@@ -1,0 +1,73 @@
+model,mange_prompt,control_prompt,auc,sens_at_spec95
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,a photo of a healthy coyote or fox with full fur,0.5077867625037437,0.04726890756302521
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,a photo of a wild canid with normal skin and a thick coat,0.49302527614819514,0.04726890756302521
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,a photo of a healthy fox or coyote in the wild,0.522918758698448,0.07563025210084033
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,"a photo of a wild canid with intact, unbroken skin",0.49957829043567115,0.03991596638655462
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,"a photo of a normal, healthy animal",0.495507637017071,0.03676470588235294
+clip_vitb32,a photo of a coyote or fox with sarcoptic mange,a photo of a wild canid with no skin disease,0.4976558233356236,0.045168067226890755
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,a photo of a healthy coyote or fox with full fur,0.5281202103482903,0.059873949579831935
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,a photo of a wild canid with normal skin and a thick coat,0.5275168243397987,0.04936974789915966
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,a photo of a healthy fox or coyote in the wild,0.548479533322763,0.08718487394957983
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,"a photo of a wild canid with intact, unbroken skin",0.5511424695664429,0.07878151260504201
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,"a photo of a normal, healthy animal",0.5263122544615331,0.037815126050420166
+clip_vitb32,a photo of a wild canid with mange and patchy hair loss,a photo of a wild canid with no skin disease,0.5422617946549689,0.0546218487394958
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin",a photo of a healthy coyote or fox with full fur,0.49860934940013746,0.03991596638655462
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin",a photo of a wild canid with normal skin and a thick coat,0.46253831721367794,0.03046218487394958
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin",a photo of a healthy fox or coyote in the wild,0.5186730352518365,0.04096638655462185
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin","a photo of a wild canid with intact, unbroken skin",0.46524694783573806,0.052521008403361345
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin","a photo of a normal, healthy animal",0.4758810757007205,0.037815126050420166
+clip_vitb32,"a photo of a wild canid with crusty, thickened skin",a photo of a wild canid with no skin disease,0.45917950513538747,0.025210084033613446
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,a photo of a healthy coyote or fox with full fur,0.5371093405915826,0.046218487394957986
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,a photo of a wild canid with normal skin and a thick coat,0.5042743512499339,0.06092436974789916
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,a photo of a healthy fox or coyote in the wild,0.543365066152247,0.0546218487394958
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,"a photo of a wild canid with intact, unbroken skin",0.5110150978630446,0.0661764705882353
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,"a photo of a normal, healthy animal",0.5039693550376125,0.05777310924369748
+clip_vitb32,a photo of a fox or coyote with a severe skin disease,a photo of a wild canid with no skin disease,0.5095947183905009,0.051470588235294115
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a healthy coyote or fox with full fur,0.5201980163134436,0.05672268907563025
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a wild canid with normal skin and a thick coat,0.5146392676567482,0.04201680672268908
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a healthy fox or coyote in the wild,0.5415147190951852,0.05357142857142857
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,"a photo of a wild canid with intact, unbroken skin",0.5206692739989077,0.05777310924369748
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,"a photo of a normal, healthy animal",0.5042402180998186,0.059873949579831935
+clip_vitb32,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a wild canid with no skin disease,0.5167098285855222,0.05777310924369748
+clip_vitb32,"a photo of a scabby, hairless wild canid",a photo of a healthy coyote or fox with full fur,0.5067682733470746,0.05777310924369748
+clip_vitb32,"a photo of a scabby, hairless wild canid",a photo of a wild canid with normal skin and a thick coat,0.5013003629124606,0.058823529411764705
+clip_vitb32,"a photo of a scabby, hairless wild canid",a photo of a healthy fox or coyote in the wild,0.5240440515828974,0.06302521008403361
+clip_vitb32,"a photo of a scabby, hairless wild canid","a photo of a wild canid with intact, unbroken skin",0.5114527729330727,0.05567226890756303
+clip_vitb32,"a photo of a scabby, hairless wild canid","a photo of a normal, healthy animal",0.5038653039832285,0.051470588235294115
+clip_vitb32,"a photo of a scabby, hairless wild canid",a photo of a wild canid with no skin disease,0.5078594330814087,0.059873949579831935
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,a photo of a healthy coyote or fox with full fur,0.6340684072371088,0.12710084033613445
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,a photo of a wild canid with normal skin and a thick coat,0.459841798354562,0.03571428571428571
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,a photo of a healthy fox or coyote in the wild,0.5879424096682698,0.10819327731092437
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,"a photo of a wild canid with intact, unbroken skin",0.4524932614555256,0.03361344537815126
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,"a photo of a normal, healthy animal",0.6105077251026197,0.1092436974789916
+bioclip_v1,a photo of a coyote or fox with sarcoptic mange,a photo of a wild canid with no skin disease,0.486022475027747,0.031512605042016806
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,a photo of a healthy coyote or fox with full fur,0.6321415358596268,0.08298319327731092
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,a photo of a wild canid with normal skin and a thick coat,0.4946278825995807,0.04726890756302521
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,a photo of a healthy fox or coyote in the wild,0.5986767348448814,0.08718487394957983
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,"a photo of a wild canid with intact, unbroken skin",0.4896290277117136,0.046218487394957986
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,"a photo of a normal, healthy animal",0.6297813936895513,0.13130252100840337
+bioclip_v1,a photo of a wild canid with mange and patchy hair loss,a photo of a wild canid with no skin disease,0.5123490433909412,0.07563025210084033
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin",a photo of a healthy coyote or fox with full fur,0.6330697373288938,0.09978991596638656
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin",a photo of a wild canid with normal skin and a thick coat,0.5110607922414249,0.026260504201680673
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin",a photo of a healthy fox or coyote in the wild,0.6024319318922537,0.09138655462184873
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin","a photo of a wild canid with intact, unbroken skin",0.5136884942656308,0.008403361344537815
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin","a photo of a normal, healthy animal",0.6517031340838222,0.1638655462184874
+bioclip_v1,"a photo of a wild canid with crusty, thickened skin",a photo of a wild canid with no skin disease,0.528278764335923,0.05672268907563025
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,a photo of a healthy coyote or fox with full fur,0.6342060409069288,0.15126050420168066
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,a photo of a wild canid with normal skin and a thick coat,0.4845679624050878,0.04411764705882353
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,a photo of a healthy fox or coyote in the wild,0.6178859908743372,0.10189075630252101
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,"a photo of a wild canid with intact, unbroken skin",0.48148992301323046,0.029411764705882353
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,"a photo of a normal, healthy animal",0.6230400965417613,0.13130252100840337
+bioclip_v1,a photo of a fox or coyote with a severe skin disease,a photo of a wild canid with no skin disease,0.502831950390219,0.04411764705882353
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a healthy coyote or fox with full fur,0.6399139844617092,0.12920168067226892
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a wild canid with normal skin and a thick coat,0.49549112097669257,0.03991596638655462
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a healthy fox or coyote in the wild,0.6100342652784385,0.09243697478991597
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,"a photo of a wild canid with intact, unbroken skin",0.4993856032979229,0.03466386554621849
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,"a photo of a normal, healthy animal",0.6693323555837429,0.14180672268907563
+bioclip_v1,a photo of a wild canid with an infected skin lesion and fur loss,a photo of a wild canid with no skin disease,0.5201165371809101,0.0546218487394958
+bioclip_v1,"a photo of a scabby, hairless wild canid",a photo of a healthy coyote or fox with full fur,0.5795930007223016,0.10714285714285714
+bioclip_v1,"a photo of a scabby, hairless wild canid",a photo of a wild canid with normal skin and a thick coat,0.4300909042862428,0.029411764705882353
+bioclip_v1,"a photo of a scabby, hairless wild canid",a photo of a healthy fox or coyote in the wild,0.5410533710339481,0.07247899159663866
+bioclip_v1,"a photo of a scabby, hairless wild canid","a photo of a wild canid with intact, unbroken skin",0.4260626420379473,0.02100840336134454
+bioclip_v1,"a photo of a scabby, hairless wild canid","a photo of a normal, healthy animal",0.578486976551627,0.1134453781512605
+bioclip_v1,"a photo of a scabby, hairless wild canid",a photo of a wild canid with no skin disease,0.46577105685041315,0.04201680672268908

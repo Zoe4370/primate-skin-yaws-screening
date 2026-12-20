@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "accessed": "2026-12-20",
+  "positive_rule": "project 205334 OR description/tag regex (mange|mangey|sarcoptic*|scabies|scabetic)",
+  "control_rule": "research grade, no disease word, not in listed disease projects, same species x country quota",
+  "downloaded": 1906,
+  "downloaded_by_label": {
+    "control_unlabelled": 954,
+    "mange_reported": 952
+  },
+  "downloaded_by_species": {
+    "control_unlabelled|Canis latrans": 428,
+    "control_unlabelled|Urocyon cinereoargenteus": 8,
+    "control_unlabelled|Vulpes vulpes": 518,
+    "mange_reported|Canis latrans": 428,
+    "mange_reported|Urocyon cinereoargenteus": 8,
+    "mange_reported|Vulpes vulpes": 516
+  },
+  "downloaded_by_country": {
+    "control_unlabelled|CA": 120,
+    "control_unlabelled|US": 834,
+    "mange_reported|CA": 120,
+    "mange_reported|US": 832
+  },
+  "positive_evidence": {
+    "text": 728,
+    "project": 160,
+    "project+text": 64
+  },
+  "quality_grade": {
+    "control_unlabelled|research": 954,
+    "mange_reported|casual": 6,
+    "mange_reported|needs_id": 8,
+    "mange_reported|research": 938
+  },
+  "licenses": {
+    "control_unlabelled|cc-by": 59,
+    "control_unlabelled|cc-by-nc": 834,
+    "control_unlabelled|cc-by-nc-sa": 20,
+    "control_unlabelled|cc-by-sa": 7,
+    "control_unlabelled|cc0": 34,
+    "mange_reported|cc-by": 90,
+    "mange_reported|cc-by-nc": 822,
+    "mange_reported|cc-by-nc-sa": 6,
+    "mange_reported|cc-by-sa": 11,
+    "mange_reported|cc0": 23
+  },
+  "observers": 1435,
+  "date_min": "1992-05-10",
+  "date_max": "2026-12-09",
+  "queries": "see pipeline/01_acquire_mange.py (project 205334 + keyword searches per species x place; controls sampled seed 42)"
+}

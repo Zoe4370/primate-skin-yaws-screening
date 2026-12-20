@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "target": 1500,
+  "available_eligible_observations": 10325,
+  "strata": 46,
+  "requested": 1500,
+  "downloaded": 1500,
+  "species": 14,
+  "countries": 11,
+  "observers": 769,
+  "licenses": {
+    "cc-by-nc": 1252,
+    "cc-by": 143,
+    "cc-by-sa": 63,
+    "cc-by-nc-sa": 23,
+    "cc0": 19
+  },
+  "accessed": "2026-12-19"
+}

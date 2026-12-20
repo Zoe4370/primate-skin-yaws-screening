@@ -1,0 +1,196 @@
+{
+  "field": {
+    "images": 1500,
+    "observations": 1500,
+    "species": 14,
+    "countries": 11,
+    "observers": 769,
+    "licenses": {
+      "cc-by-nc": 1252,
+      "cc-by": 143,
+      "cc-by-sa": 63,
+      "cc-by-nc-sa": 23,
+      "cc0": 19
+    },
+    "observed_on_min": "1975-02-05",
+    "observed_on_max": "2026-12-14",
+    "species_counts": {
+      "Papio anubis": 323,
+      "Cercopithecus mitis": 292,
+      "Pan troglodytes": 238,
+      "Papio cynocephalus": 157,
+      "Allochrocebus lhoesti": 105,
+      "Chlorocebus sabaeus": 86,
+      "Piliocolobus tephrosceles": 76,
+      "Cercopithecus campbelli": 65,
+      "Papio papio": 54,
+      "Piliocolobus badius": 50,
+      "Cercocebus atys": 27,
+      "Gorilla gorilla": 16,
+      "Cercopithecus mona": 8,
+      "Papio hamadryas": 3
+    },
+    "country_counts": {
+      "Uganda": 360,
+      "Tanzania": 297,
+      "Kenya": 273,
+      "Rwanda": 175,
+      "Senegal": 133,
+      "C\u00f4te d'Ivoire": 94,
+      "Guinea": 60,
+      "Guinea-Bissau": 45,
+      "Cameroon": 39,
+      "Liberia": 13,
+      "Sierra Leone": 11
+    },
+    "observers_with_single_image": 517,
+    "top_observers": {
+      "ewoutknoester": 46,
+      "chimpandsee": 35,
+      "kloagba": 27,
+      "callumcarpenter": 26,
+      "roylesafaris": 25
+    },
+    "precision": {
+      "local": 1162,
+      "country_or_region": 338
+    }
+  },
+  "lesions": {
+    "yaws_panels": 26,
+    "yaws_individuals": 18,
+    "yaws_papers": 6,
+    "yaws_species": {
+      "Papio papio": 13,
+      "Pan troglodytes verus": 6,
+      "Papio anubis": 3,
+      "Pan troglodytes schweinfurthii": 1,
+      "Allochrocebus lhoesti": 1,
+      "Piliocolobus tephrosceles": 1,
+      "Chlorocebus sabaeus": 1
+    },
+    "yaws_n_species": 7,
+    "yaws_countries": {
+      "Guinea-Bissau": 13,
+      "Uganda": 4,
+      "Senegal": 4,
+      "Guinea": 3,
+      "Tanzania": 2
+    },
+    "yaws_settings": {
+      "camera trap": 15,
+      "field photograph": 5,
+      "video still": 3,
+      "clinical photograph": 2,
+      "necropsy photograph": 1
+    },
+    "yaws_body_sites": {
+      "orofacial": 5,
+      "face/muzzle": 3,
+      "anogenital": 3,
+      "nose/muzzle": 2,
+      "tail/hindquarters": 2,
+      "hand": 1,
+      "face": 1,
+      "limbs/hindquarters/tail": 1,
+      "face/hands": 1,
+      "face/hindquarters/tail": 1,
+      "elbow/ear": 1,
+      "face/ear": 1,
+      "muzzle": 1,
+      "digits/ear": 1,
+      "hands/feet": 1,
+      "hindquarters": 1
+    },
+    "leprosy_panels": 7,
+    "leprosy_individuals": 3,
+    "leprosy_species": {
+      "Pan troglodytes verus": 7
+    },
+    "leprosy_countries": {
+      "C\u00f4te d'Ivoire": 4,
+      "Guinea-Bissau": 3
+    },
+    "leprosy_settings": {
+      "camera trap": 7
+    },
+    "license_counts": {
+      "CC BY 4.0": 24,
+      "Public domain (CDC EID)": 9
+    }
+  },
+  "spatial": {
+    "n_field": 1500,
+    "n_sites": 9,
+    "precision_mix": {
+      "local": 1162,
+      "country_or_region": 338
+    },
+    "field_within_25km": 299,
+    "field_share_within_25km": 0.19933333333333333,
+    "local_coord_within_25km": 121,
+    "field_within_50km": 351,
+    "field_share_within_50km": 0.234,
+    "local_coord_within_50km": 161,
+    "field_within_100km": 474,
+    "field_share_within_100km": 0.316,
+    "local_coord_within_100km": 275,
+    "field_by_nearest_site": {
+      "Kibale National Park": 589,
+      "Tarangire National Park": 289,
+      "Lake Manyara National Park": 243,
+      "Tai National Park": 147,
+      "Niokolo-Koba National Park": 84,
+      "Cantanhez National Park": 83,
+      "Dindefelo Community Nature Reserve": 28,
+      "Haut Niger National Park": 20,
+      "Sangaredi": 17
+    },
+    "observers_within_50km": 195,
+    "countries_within_50km": [
+      "C\u00f4te d'Ivoire",
+      "Guinea",
+      "Guinea-Bissau",
+      "Liberia",
+      "Senegal",
+      "Tanzania",
+      "Uganda"
+    ],
+    "median_nearest_site_km": 200.39042837328196,
+    "n_grid_cells": 128,
+    "proximity_permutation": {
+      "clip_vitb32_probe": {
+        "top5pct_mean_km": 293.9318950469678,
+        "all_mean_km": 259.8821865392984,
+        "null_mean_km": 260.62380443601256,
+        "p_one_sided_closer": 0.8165,
+        "flag_rate_within_50km": 0.07407407407407407,
+        "flag_rate_beyond_50km": 0.04264577893820714
+      },
+      "clip_vitb32_zero_shot": {
+        "top5pct_mean_km": 305.779558134238,
+        "all_mean_km": 259.8821865392984,
+        "null_mean_km": 260.62380443601256,
+        "p_one_sided_closer": 0.8915,
+        "flag_rate_within_50km": 0.06837606837606838,
+        "flag_rate_beyond_50km": 0.044386422976501305
+      },
+      "bioclip_v1_probe": {
+        "top5pct_mean_km": 291.83708685517536,
+        "all_mean_km": 259.8821865392984,
+        "null_mean_km": 260.62380443601256,
+        "p_one_sided_closer": 0.8015,
+        "flag_rate_within_50km": 0.04843304843304843,
+        "flag_rate_beyond_50km": 0.050478677110530897
+      },
+      "bioclip_v1_zero_shot": {
+        "top5pct_mean_km": 261.0299675598499,
+        "all_mean_km": 259.8821865392984,
+        "null_mean_km": 260.62380443601256,
+        "p_one_sided_closer": 0.5285,
+        "flag_rate_within_50km": 0.04843304843304843,
+        "flag_rate_beyond_50km": 0.050478677110530897
+      }
+    }
+  }
+}

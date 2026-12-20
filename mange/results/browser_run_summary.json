@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-20",
+  "runner": "Chromium (Playwright cloud browser), page in a routed local origin serving mange/site files",
+  "encoder": "Xenova/clip-vit-base-patch32 q8 (transformers.js 3.7.5), same preprocessing call as mange/site/app.js",
+  "n_images": 1906,
+  "threshold_spec95": 0.3313363194465637,
+  "pearson_r_vs_python_onnx": 0.985,
+  "spearman_rho_vs_python_onnx": 0.984,
+  "flag_agreement_vs_python_onnx": 0.9607,
+  "flag_agreement_n": 1831,
+  "browser_full_data_auc": 0.8263,
+  "python_onnx_full_data_auc": 0.8287,
+  "browser_sensitivity_at_own_spec95": 0.4338,
+  "abs_score_diff_mean": 0.1212,
+  "abs_score_diff_median": 0.1,
+  "abs_score_diff_max": 0.7549
+}

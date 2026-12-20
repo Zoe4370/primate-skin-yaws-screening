@@ -1,0 +1,24 @@
+{
+  "model": "CLIP ViT-B/32 vision encoder (Xenova ONNX q8) + logistic probe trained with open_clip",
+  "onnx_source": "https://huggingface.co/Xenova/clip-vit-base-patch32 (onnx/vision_model_quantized.onnx)",
+  "n": 1906,
+  "n_pos": 952,
+  "n_neg": 954,
+  "auc_full_onnx": 0.8286835174321301,
+  "sens_at_spec95_full_onnx": 0.44432773109243695,
+  "thresholds_onnx": {
+    "spec90": 0.06890925765037537,
+    "spec95": 0.3313363194465637,
+    "spec99": 0.8737918138504028,
+    "control_q50": -0.7299591898918152,
+    "control_q05": -1.789840579032898,
+    "pos_q50": 0.1971222460269928
+  },
+  "comparison_with_openclip_reference": {
+    "n": 1906,
+    "pearson_r": 0.9531769919281072,
+    "spearman_rho": 0.9510591428562527,
+    "flag_agreement_vs_openclip_at_same_rule": 0.9328436516264428
+  },
+  "note": "Full-data numbers are descriptive (the probe was trained on all images); the honest performance numbers are the observer-grouped CV values in validation_summary.json."
+}

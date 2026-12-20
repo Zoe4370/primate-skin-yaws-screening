@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, audit or code, please cite this repository and the original lesion sources listed in Table 1."
+title: "Looking for Yaws in the Open Image Commons: A Feasibility Benchmark and Confounding Audit for Vision-Language Screening of Primate Skin Lesions"
+type: software
+authors:
+  - family-names: Gumise
+    given-names: Zoe Faith
+    website: "https://github.com/Zoe4370"
+year: 2026
+date-released: "2026-12-19"
+version: "1.0.0"
+url: "https://github.com/Zoe4370/primate-skin-yaws-screening"
+keywords:
+  - yaws-like lesions
+  - treponematosis
+  - non-human primates
+  - vision-language models
+  - CLIP
+  - BioCLIP
+  - dataset audit
+  - shortcut learning
+  - wildlife health
+license: MIT

@@ -1,0 +1,10 @@
+site,country,latitude,longitude,panels,reference
+Sangaredi,Guinea,10.63,-13.47,YL_001,Mubemba et al. 2020
+Haut Niger National Park,Guinea,10.35,-10.65,"YL_002,YL_003",Mubemba et al. 2020
+Cantanhez National Park,Guinea-Bissau,11.25,-15.05,"YL_014-YL_026,LP_001-LP_003",Ramon et al. 2026; Hockings et al. 2021
+Tai National Park,Cote d'Ivoire,5.85,-7.35,LP_004-LP_007,Hockings et al. 2021
+Dindefelo Community Nature Reserve,Senegal,12.35,-12.3,YL_011-YL_013,Labarrere et al. 2026
+Niokolo-Koba National Park,Senegal,13.07,-12.72,YL_010,Knauf et al. 2015
+Kibale National Park,Uganda,0.5,30.4,YL_004-YL_007,Goldberg et al. 2025
+Lake Manyara National Park,Tanzania,-3.6,35.8,YL_008,Chuma et al. 2018
+Tarangire National Park,Tanzania,-3.85,36.0,YL_009,Chuma et al. 2018

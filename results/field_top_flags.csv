@@ -1,0 +1,51 @@
+image_id,species,country,observer,group_id,model,probe_score,zs_score,zs_source
+FIELD_0313,Cercopithecus mitis,Rwanda,abclooksatbirds,obs_257494626,clip_vitb32,1.2376897,0.0007304549,-0.049127594
+FIELD_1333,Papio papio,Guinea-Bissau,chloechesney,obs_353485222,clip_vitb32,1.106388,0.017751858,0.012331456
+FIELD_1481,Piliocolobus tephrosceles,Uganda,whalesouldreamer,obs_309011739,clip_vitb32,1.0313303,0.004353285,-0.024700344
+FIELD_0396,Cercopithecus mitis,Tanzania,tobin_sparling,obs_318670429,clip_vitb32,0.80756986,0.005761206,-0.035994112
+FIELD_0603,Pan troglodytes,Cameroon,ernest_fotsing,obs_231778405,clip_vitb32,0.56778985,-0.005707115,-0.06598815
+FIELD_0711,Pan troglodytes,Sierra Leone,chimpandsee,obs_382627416,clip_vitb32,0.54947215,0.0021173358,-0.051078618
+FIELD_0836,Pan troglodytes,Uganda,douglasglobal,obs_413020633,clip_vitb32,0.52299815,0.009542942,-0.04640858
+FIELD_0604,Pan troglodytes,Cameroon,ernest_fotsing,obs_231778406,clip_vitb32,0.49906704,-0.0053749382,-0.045853317
+FIELD_0198,Cercopithecus mitis,Kenya,ewoutknoester,obs_270774898,clip_vitb32,0.4524296,0.0074860454,-0.01755859
+FIELD_0822,Pan troglodytes,Uganda,francisnge,obs_327956942,clip_vitb32,0.43705532,0.0058336854,-0.02214919
+FIELD_1243,Papio cynocephalus,Kenya,ewoutknoester,obs_377986596,clip_vitb32,0.4319545,0.0029118955,-0.057570606
+FIELD_1072,Papio anubis,Uganda,n8swick,obs_6949501,clip_vitb32,0.3940651,0.0022917092,-0.04232557
+FIELD_0794,Pan troglodytes,Uganda,bluejeanyogini,obs_180052492,clip_vitb32,0.38658577,0.006329596,-0.053630397
+FIELD_1205,Papio cynocephalus,Kenya,ewoutknoester,obs_260970049,clip_vitb32,0.32349002,0.0015622377,-0.052417934
+FIELD_1207,Papio cynocephalus,Kenya,ewoutknoester,obs_270774867,clip_vitb32,0.28626156,0.0011760294,-0.081835866
+FIELD_1202,Papio cynocephalus,Kenya,galewski,obs_255982836,clip_vitb32,0.2627915,0.009023309,-0.024798617
+FIELD_0736,Pan troglodytes,Tanzania,schneidermarkus,obs_281748362,clip_vitb32,0.26127318,0.008813828,-0.03387244
+FIELD_1366,Papio papio,Senegal,pmaaskant,obs_356747395,clip_vitb32,0.24943894,0.0011463165,-0.041682392
+FIELD_1187,Papio cynocephalus,Kenya,lkliewer,obs_180363313,clip_vitb32,0.24714163,0.0029830337,-0.04926169
+FIELD_0636,Pan troglodytes,Côte d'Ivoire,kloagba,obs_403217844,clip_vitb32,0.23873775,0.0064962506,-0.06204161
+FIELD_0490,Cercopithecus mona,Cameroon,muir,obs_57991,clip_vitb32,0.18501234,0.01462853,-0.02570197
+FIELD_0286,Cercopithecus mitis,Kenya,aerctico,obs_420640206,clip_vitb32,0.17029482,0.0049509406,-0.039264083
+FIELD_0258,Cercopithecus mitis,Kenya,ewoutknoester,obs_377986257,clip_vitb32,0.15266226,0.0033596754,-0.042939782
+FIELD_0241,Cercopithecus mitis,Kenya,ewoutknoester,obs_335205281,clip_vitb32,0.08897182,-0.00047141314,-0.070206195
+FIELD_0276,Cercopithecus mitis,Kenya,ewoutknoester,obs_410685775,clip_vitb32,0.06897032,0.004226476,-0.06547727
+FIELD_0132,Cercocebus atys,Guinea,dalempijevic1,obs_331587512,bioclip_v1,1.2074323,0.000776954,0.025385767
+FIELD_0705,Pan troglodytes,Senegal,pmaaskant,obs_358530655,bioclip_v1,0.98209625,-0.030168071,-0.029508844
+FIELD_1112,Papio anubis,Uganda,roylesafaris,obs_205385390,bioclip_v1,0.9557933,-0.023420848,-0.08463619
+FIELD_0078,Allochrocebus lhoesti,Uganda,elliotgreiner,obs_246280297,bioclip_v1,0.90121126,0.0005917847,0.031752378
+FIELD_1292,Papio cynocephalus,Tanzania,fmelvinessom,obs_263176263,bioclip_v1,0.83998626,-0.025685899,-0.03410685
+FIELD_0617,Pan troglodytes,Côte d'Ivoire,galat-luong_anh,obs_101704492,bioclip_v1,0.74561024,0.023735434,-0.09180936
+FIELD_0202,Cercopithecus mitis,Kenya,wasinitourguide,obs_272683948,bioclip_v1,0.6547167,-0.0068189204,-0.06847202
+FIELD_1315,Papio cynocephalus,Tanzania,amarzee,obs_416695840,bioclip_v1,0.63135195,-0.026116699,-0.021642506
+FIELD_0514,Chlorocebus sabaeus,Guinea,samuel-peta,obs_384525170,bioclip_v1,0.61170936,-0.0024140477,-0.009029508
+FIELD_1205,Papio cynocephalus,Kenya,ewoutknoester,obs_260970049,bioclip_v1,0.60125405,-0.018951751,-0.052107163
+FIELD_0204,Cercopithecus mitis,Kenya,ewoutknoester,obs_283970954,bioclip_v1,0.5953708,-0.014657572,-0.012052827
+FIELD_0596,Gorilla gorilla,Cameroon,chimpandsee,obs_374072351,bioclip_v1,0.58585036,0.001273714,-0.056213923
+FIELD_1224,Papio cynocephalus,Kenya,ewoutknoester,obs_326999030,bioclip_v1,0.5226251,-0.0150488615,-0.023075335
+FIELD_0663,Pan troglodytes,Guinea-Bissau,callumcarpenter,obs_328227174,bioclip_v1,0.44236112,0.0062576234,0.005157478
+FIELD_1243,Papio cynocephalus,Kenya,ewoutknoester,obs_377986596,bioclip_v1,0.41927856,-0.03552272,-0.057476103
+FIELD_1254,Papio cynocephalus,Tanzania,martingrimm,obs_4418061,bioclip_v1,0.38099796,-0.033184245,-0.09275352
+FIELD_0653,Pan troglodytes,Guinea,chimpandsee,obs_339088166,bioclip_v1,0.37752536,-0.009351641,-0.051846653
+FIELD_0700,Pan troglodytes,Senegal,jujurenoult,obs_35866319,bioclip_v1,0.35302368,-0.031538986,-0.12820826
+FIELD_1283,Papio cynocephalus,Tanzania,kenny_well,obs_242159155,bioclip_v1,0.3318655,0.014460273,0.024815224
+FIELD_1187,Papio cynocephalus,Kenya,lkliewer,obs_180363313,bioclip_v1,0.331164,-0.02633635,-0.042630695
+FIELD_0275,Cercopithecus mitis,Kenya,ewoutknoester,obs_410685767,bioclip_v1,0.32370806,-0.028636605,-0.0053476617
+FIELD_0630,Pan troglodytes,Côte d'Ivoire,kloagba,obs_402706589,bioclip_v1,0.31959623,0.0034396946,-0.03518279
+FIELD_0258,Cercopithecus mitis,Kenya,ewoutknoester,obs_377986257,bioclip_v1,0.2930355,-0.041368797,-0.044719525
+FIELD_1220,Papio cynocephalus,Kenya,ewoutknoester,obs_313907146,bioclip_v1,0.27975196,-0.031666823,-0.06254135
+FIELD_0277,Cercopithecus mitis,Kenya,ewoutknoester,obs_410685849,bioclip_v1,0.21384916,-0.011845276,-0.043390617

@@ -1,0 +1,222 @@
+{
+  "n_field": 1500,
+  "n_sites": 9,
+  "precision_mix": {
+    "local": 1162,
+    "country_or_region": 338
+  },
+  "sites": [
+    {
+      "site": "Sangaredi",
+      "country": "Guinea",
+      "latitude": 10.63,
+      "longitude": -13.47,
+      "panels": "YL_001",
+      "reference": "Mubemba et al. 2020"
+    },
+    {
+      "site": "Haut Niger National Park",
+      "country": "Guinea",
+      "latitude": 10.35,
+      "longitude": -10.65,
+      "panels": "YL_002,YL_003",
+      "reference": "Mubemba et al. 2020"
+    },
+    {
+      "site": "Cantanhez National Park",
+      "country": "Guinea-Bissau",
+      "latitude": 11.25,
+      "longitude": -15.05,
+      "panels": "YL_014-YL_026,LP_001-LP_003",
+      "reference": "Ramon et al. 2026; Hockings et al. 2021"
+    },
+    {
+      "site": "Tai National Park",
+      "country": "Cote d'Ivoire",
+      "latitude": 5.85,
+      "longitude": -7.35,
+      "panels": "LP_004-LP_007",
+      "reference": "Hockings et al. 2021"
+    },
+    {
+      "site": "Dindefelo Community Nature Reserve",
+      "country": "Senegal",
+      "latitude": 12.35,
+      "longitude": -12.3,
+      "panels": "YL_011-YL_013",
+      "reference": "Labarrere et al. 2026"
+    },
+    {
+      "site": "Niokolo-Koba National Park",
+      "country": "Senegal",
+      "latitude": 13.07,
+      "longitude": -12.72,
+      "panels": "YL_010",
+      "reference": "Knauf et al. 2015"
+    },
+    {
+      "site": "Kibale National Park",
+      "country": "Uganda",
+      "latitude": 0.5,
+      "longitude": 30.4,
+      "panels": "YL_004-YL_007",
+      "reference": "Goldberg et al. 2025"
+    },
+    {
+      "site": "Lake Manyara National Park",
+      "country": "Tanzania",
+      "latitude": -3.6,
+      "longitude": 35.8,
+      "panels": "YL_008",
+      "reference": "Chuma et al. 2018"
+    },
+    {
+      "site": "Tarangire National Park",
+      "country": "Tanzania",
+      "latitude": -3.85,
+      "longitude": 36.0,
+      "panels": "YL_009",
+      "reference": "Chuma et al. 2018"
+    }
+  ],
+  "field_within_25km": 299,
+  "field_share_within_25km": 0.19933333333333333,
+  "local_coord_within_25km": 121,
+  "field_within_50km": 351,
+  "field_share_within_50km": 0.234,
+  "local_coord_within_50km": 161,
+  "field_within_100km": 474,
+  "field_share_within_100km": 0.316,
+  "local_coord_within_100km": 275,
+  "field_by_nearest_site": {
+    "Kibale National Park": 589,
+    "Tarangire National Park": 289,
+    "Lake Manyara National Park": 243,
+    "Tai National Park": 147,
+    "Niokolo-Koba National Park": 84,
+    "Cantanhez National Park": 83,
+    "Dindefelo Community Nature Reserve": 28,
+    "Haut Niger National Park": 20,
+    "Sangaredi": 17
+  },
+  "observers_within_50km": 195,
+  "countries_within_50km": [
+    "C\u00f4te d'Ivoire",
+    "Guinea",
+    "Guinea-Bissau",
+    "Liberia",
+    "Senegal",
+    "Tanzania",
+    "Uganda"
+  ],
+  "median_nearest_site_km": 200.39042837328196,
+  "n_grid_cells": 128,
+  "proximity_permutation": {
+    "clip_vitb32_probe": {
+      "top5pct_mean_km": 293.9318950469678,
+      "all_mean_km": 259.8821865392984,
+      "null_mean_km": 260.62380443601256,
+      "p_one_sided_closer": 0.8165,
+      "flag_rate_within_50km": 0.07407407407407407,
+      "flag_rate_beyond_50km": 0.04264577893820714
+    },
+    "clip_vitb32_zero_shot": {
+      "top5pct_mean_km": 305.779558134238,
+      "all_mean_km": 259.8821865392984,
+      "null_mean_km": 260.62380443601256,
+      "p_one_sided_closer": 0.8915,
+      "flag_rate_within_50km": 0.06837606837606838,
+      "flag_rate_beyond_50km": 0.044386422976501305
+    },
+    "bioclip_v1_probe": {
+      "top5pct_mean_km": 291.83708685517536,
+      "all_mean_km": 259.8821865392984,
+      "null_mean_km": 260.62380443601256,
+      "p_one_sided_closer": 0.8015,
+      "flag_rate_within_50km": 0.04843304843304843,
+      "flag_rate_beyond_50km": 0.050478677110530897
+    },
+    "bioclip_v1_zero_shot": {
+      "top5pct_mean_km": 261.0299675598499,
+      "all_mean_km": 259.8821865392984,
+      "null_mean_km": 260.62380443601256,
+      "p_one_sided_closer": 0.5285,
+      "flag_rate_within_50km": 0.04843304843304843,
+      "flag_rate_beyond_50km": 0.050478677110530897
+    }
+  },
+  "panel_sites": [
+    {
+      "site": "Cantanhez National Park",
+      "country": "Guinea-Bissau",
+      "latitude": 11.25,
+      "longitude": -15.05,
+      "n_panels": 16,
+      "n_yaws": 13,
+      "n_leprosy": 3
+    },
+    {
+      "site": "Dindefelo Community Nature Reserve",
+      "country": "Senegal",
+      "latitude": 12.35,
+      "longitude": -12.3,
+      "n_panels": 3,
+      "n_yaws": 3,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Haut Niger National Park",
+      "country": "Guinea",
+      "latitude": 10.35,
+      "longitude": -10.65,
+      "n_panels": 2,
+      "n_yaws": 2,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Kibale National Park",
+      "country": "Uganda",
+      "latitude": 0.5,
+      "longitude": 30.4,
+      "n_panels": 4,
+      "n_yaws": 4,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Lake Manyara National Park",
+      "country": "Tanzania",
+      "latitude": -3.6,
+      "longitude": 35.8,
+      "n_panels": 1,
+      "n_yaws": 1,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Niokolo-Koba National Park",
+      "country": "Senegal",
+      "latitude": 13.07,
+      "longitude": -12.72,
+      "n_panels": 1,
+      "n_yaws": 1,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Sangaredi",
+      "country": "Guinea",
+      "latitude": 10.63,
+      "longitude": -13.47,
+      "n_panels": 1,
+      "n_yaws": 1,
+      "n_leprosy": 0
+    },
+    {
+      "site": "Tarangire National Park",
+      "country": "Tanzania",
+      "latitude": -3.85,
+      "longitude": 36.0,
+      "n_panels": 1,
+      "n_yaws": 1,
+      "n_leprosy": 0
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mangy Canid Screen — research demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="kicker">Research prototype · not a diagnosis</p>
+    <h1>Mangy Canid Screen</h1>
+    <p class="lede">Upload a photo of a coyote or fox. The model scores how much the photo looks like
+      an iNaturalist photo that a member of the public reported as mangy. It does not confirm
+      sarcoptic mange.</p>
+  </header>
+
+  <main>
+    <section class="card tool" aria-labelledby="tool-title">
+      <h2 id="tool-title">Score a photo</h2>
+      <div class="tool-grid">
+        <div>
+          <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload or drop a canid photo">
+            <input id="file-input" type="file" accept="image/*" hidden>
+            <p id="drop-text">Click to choose a photo, or drop one here.<br><span class="small">JPEG / PNG · stays in your browser</span></p>
+            <img id="preview" alt="Selected photo preview" hidden>
+          </div>
+          <div class="row">
+            <button id="score-btn" class="primary" disabled>Score this photo</button>
+            <button id="reset-btn" class="ghost" hidden>Clear</button>
+          </div>
+          <div id="status" class="status" role="status" aria-live="polite">Model not loaded yet. The first score downloads the CLIP vision encoder (about 90 MB).</div>
+        </div>
+
+        <div id="result" class="result" hidden>
+          <p class="result-label">Model score</p>
+          <p id="score-value" class="score">—</p>
+          <p id="flag" class="flag">—</p>
+          <div class="meter" aria-hidden="true"><div id="meter-fill"></div></div>
+          <p id="meter-note" class="small"></p>
+          <details>
+            <summary>What the score means</summary>
+            <p id="score-detail" class="small"></p>
+            <p class="small">The flag line is the 95th percentile of scores on 954 control photos
+              (coyote and fox photos without any mange word). At that line, about 1 in 20 controls
+              is flagged, and in cross-validation only about 38% of reported-mange photos were flagged
+              (CLIP; 43% for BioCLIP v1). This encoder is a quantised browser version, so its score
+              can differ from the Python version in the paper. In a check on 9 photos, 8 of 9 flag
+              decisions matched; clear high or low photos differed by 0.01–0.08, and photos close
+              to the line differed by up to 0.36 (one control crossed the line).</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="samples">
+        <p class="small strong">Or try an example from the study data (chosen as clear high-score or low-score cases, not a random sample):</p>
+        <div id="sample-list" class="sample-list"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What this model is, and what it is not</h2>
+      <div class="two-col">
+        <div>
+          <h3>How it works</h3>
+          <p>CLIP ViT-B/32 turns the photo into a 512-number vector. A logistic regression probe,
+            trained on 952 observer-reported mange photos and 954 control photos of the same three
+            species, turns that vector into one score. Everything runs in your browser; the photo is
+            not uploaded anywhere.</p>
+          <h3>What the study found</h3>
+          <ul>
+            <li>Observer-grouped cross-validation AUC: <strong>0.79</strong> (CLIP) and
+              <strong>0.82</strong> (BioCLIP v1), with 1,435 observers and one photo per observation.</li>
+            <li>Geography hold-out (train in the US, test in Canada): AUC <strong>0.79–0.83</strong>.</li>
+            <li>Label-source hold-out (train on project-submitted cases, test on text-only cases):
+              AUC falls to <strong>0.65</strong>.</li>
+            <li>Metadata only, with no pixels (species, state, month, photo count and similar):
+              AUC <strong>0.665</strong>. Reported cases differ from controls in how they were
+              photographed and where.</li>
+            <li>Zero-shot CLIP prompts were weak: AUC 0.54 (CLIP) and 0.64 (BioCLIP).</li>
+            <li>Applied to 26 primate yaws-like panels, the mange probe flagged 35% (CLIP) and
+              50% (BioCLIP) at the 95% control cut-off: cross-disease and cross-species flags matter.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Limits you must keep in mind</h3>
+          <ul>
+            <li><strong>Labels are observer reports.</strong> No veterinary exam or laboratory test
+              confirms the 952 positive photos. An informal look at 24 random positive thumbnails
+              found several with no clearly visible animal or no clear skin lesion, plus true-looking
+              cases; some high-scoring controls also had patchy fur.</li>
+            <li><strong>Species and photo type.</strong> The probe was trained on iNaturalist photos
+              of coyotes, red foxes and gray foxes in the US and Canada. It is not valid for other
+              species, other diseases, camera-trap frames, captive animals or clinical photos.</li>
+            <li><strong>Whole-image cues.</strong> The model sees fur loss, thin bodies, posture,
+              background, season and photo style, not a confirmed mite infection. It also gives
+              scores to dead animals and to photos with no clear lesion.</li>
+            <li><strong>False positives and misses.</strong> Many real cases are missed and some
+              controls are flagged. A high score is a prompt to look closer, never a diagnosis.
+              For any wildlife health decision, contact a wildlife veterinarian or agency.</li>
+          </ul>
+          <h3>Data and code</h3>
+          <p class="small">Code, metadata, licences and the paper are in the
+            <a id="repo-link" href="https://github.com/Zoe4370/primate-skin-yaws-screening">project repository</a>
+            (the <code>mange/</code> folder). Photos keep their iNaturalist licences and credits.
+            This page is a research demo built in 2026.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Research demo · visual screening only · no medical or veterinary advice · images stay on your device.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

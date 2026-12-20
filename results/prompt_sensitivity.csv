@@ -1,0 +1,73 @@
+model,yaws_prompt,healthy_prompt,auc,sens_at_spec95,leprosy_flag_at_spec95
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,a photo of a healthy primate with clear skin,0.7188595586718911,0.3076923076923077,0.42857142857142855
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,a wildlife photograph of a monkey or ape without skin lesions,0.5568673953392452,0.038461538461538464,0.0
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,"a photo of a primate with normal, unbroken skin",0.7407197360280471,0.3076923076923077,0.2857142857142857
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,a photo of a wild primate in its natural habitat,0.8814188492472675,0.5384615384615384,0.8571428571428571
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,a photo of a healthy animal,0.8187770674365848,0.34615384615384615,0.5714285714285714
+clip_vitb32,a photo of a primate with a yaws-like skin lesion,a photo of a primate with intact fur and skin,0.6819447308723448,0.2692307692307692,0.7142857142857143
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a healthy primate with clear skin,0.7498968859558671,0.34615384615384615,0.7142857142857143
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,a wildlife photograph of a monkey or ape without skin lesions,0.7212054031759126,0.2692307692307692,0.0
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,"a photo of a primate with normal, unbroken skin",0.7848525469168901,0.38461538461538464,0.7142857142857143
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a wild primate in its natural habitat,0.893947205609404,0.5384615384615384,1.0
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a healthy animal,0.8996700350587751,0.5384615384615384,0.7142857142857143
+clip_vitb32,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a primate with intact fur and skin,0.7241183749226645,0.4230769230769231,0.7142857142857143
+clip_vitb32,a close-up photo of a skin lesion on a primate,a photo of a healthy primate with clear skin,0.9393689420499072,0.8076923076923077,1.0
+clip_vitb32,a close-up photo of a skin lesion on a primate,a wildlife photograph of a monkey or ape without skin lesions,0.896370385646525,0.38461538461538464,0.2857142857142857
+clip_vitb32,a close-up photo of a skin lesion on a primate,"a photo of a primate with normal, unbroken skin",0.9523613116106414,0.7307692307692307,0.5714285714285714
+clip_vitb32,a close-up photo of a skin lesion on a primate,a photo of a wild primate in its natural habitat,0.9406578676015673,0.6923076923076923,1.0
+clip_vitb32,a close-up photo of a skin lesion on a primate,a photo of a healthy animal,0.9713342957310787,0.7692307692307693,0.8571428571428571
+clip_vitb32,a close-up photo of a skin lesion on a primate,a photo of a primate with intact fur and skin,0.9190554753557434,0.5769230769230769,0.8571428571428571
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,a photo of a healthy primate with clear skin,0.7775830068055268,0.3076923076923077,0.2857142857142857
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,a wildlife photograph of a monkey or ape without skin lesions,0.5613786347700557,0.07692307692307693,0.0
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,"a photo of a primate with normal, unbroken skin",0.79934007011755,0.38461538461538464,0.14285714285714285
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,a photo of a wild primate in its natural habitat,0.9154464838110952,0.6153846153846154,0.7142857142857143
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,a photo of a healthy animal,0.9007011755001032,0.6153846153846154,0.42857142857142855
+clip_vitb32,a wildlife photograph of a primate with a cutaneous lesion,a photo of a primate with intact fur and skin,0.7557228294493711,0.4230769230769231,0.5714285714285714
+clip_vitb32,a photo of an animal with a skin disease,a photo of a healthy primate with clear skin,0.6244070942462363,0.11538461538461539,0.14285714285714285
+clip_vitb32,a photo of an animal with a skin disease,a wildlife photograph of a monkey or ape without skin lesions,0.5228397607754176,0.0,0.0
+clip_vitb32,a photo of an animal with a skin disease,"a photo of a primate with normal, unbroken skin",0.625386677665498,0.15384615384615385,0.14285714285714285
+clip_vitb32,a photo of an animal with a skin disease,a photo of a wild primate in its natural habitat,0.8003196535368119,0.4230769230769231,1.0
+clip_vitb32,a photo of an animal with a skin disease,a photo of a healthy animal,0.8846153846153846,0.6538461538461539,0.8571428571428571
+clip_vitb32,a photo of an animal with a skin disease,a photo of a primate with intact fur and skin,0.6183233656424005,0.11538461538461539,0.42857142857142855
+clip_vitb32,a photo of a primate with an infected skin wound,a photo of a healthy primate with clear skin,0.7525778511033204,0.3076923076923077,0.5714285714285714
+clip_vitb32,a photo of a primate with an infected skin wound,a wildlife photograph of a monkey or ape without skin lesions,0.7152505671272428,0.34615384615384615,0.0
+clip_vitb32,a photo of a primate with an infected skin wound,"a photo of a primate with normal, unbroken skin",0.7820169107032378,0.38461538461538464,0.42857142857142855
+clip_vitb32,a photo of a primate with an infected skin wound,a photo of a wild primate in its natural habitat,0.8770880593936894,0.5384615384615384,0.8571428571428571
+clip_vitb32,a photo of a primate with an infected skin wound,a photo of a healthy animal,0.8643019179212209,0.5384615384615384,0.7142857142857143
+clip_vitb32,a photo of a primate with an infected skin wound,a photo of a primate with intact fur and skin,0.739069911321922,0.4230769230769231,0.7142857142857143
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,a photo of a healthy primate with clear skin,0.635801196122912,0.07692307692307693,0.0
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,a wildlife photograph of a monkey or ape without skin lesions,0.511445658898742,0.11538461538461539,0.14285714285714285
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,"a photo of a primate with normal, unbroken skin",0.6838007836667355,0.19230769230769232,0.14285714285714285
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,a photo of a wild primate in its natural habitat,0.527222107651062,0.11538461538461539,0.14285714285714285
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,a photo of a healthy animal,0.5691379665910498,0.07692307692307693,0.0
+bioclip_v1,a photo of a primate with a yaws-like skin lesion,a photo of a primate with intact fur and skin,0.6952979995875438,0.3076923076923077,0.2857142857142857
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a healthy primate with clear skin,0.6261084759744278,0.11538461538461539,0.0
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,a wildlife photograph of a monkey or ape without skin lesions,0.5138172819137966,0.11538461538461539,0.14285714285714285
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,"a photo of a primate with normal, unbroken skin",0.6546710661992163,0.19230769230769232,0.0
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a wild primate in its natural habitat,0.5162920189729842,0.07692307692307693,0.0
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a healthy animal,0.5728500721798309,0.038461538461538464,0.0
+bioclip_v1,a photo of a monkey or ape with an ulcer or open skin sore,a photo of a primate with intact fur and skin,0.651062074654568,0.07692307692307693,0.0
+bioclip_v1,a close-up photo of a skin lesion on a primate,a photo of a healthy primate with clear skin,0.5998143947205609,0.07692307692307693,0.14285714285714285
+bioclip_v1,a close-up photo of a skin lesion on a primate,a wildlife photograph of a monkey or ape without skin lesions,0.5067024128686328,0.11538461538461539,0.14285714285714285
+bioclip_v1,a close-up photo of a skin lesion on a primate,"a photo of a primate with normal, unbroken skin",0.6332749020416581,0.15384615384615385,0.2857142857142857
+bioclip_v1,a close-up photo of a skin lesion on a primate,a photo of a wild primate in its natural habitat,0.5265003093421323,0.11538461538461539,0.14285714285714285
+bioclip_v1,a close-up photo of a skin lesion on a primate,a photo of a healthy animal,0.567642812951124,0.038461538461538464,0.0
+bioclip_v1,a close-up photo of a skin lesion on a primate,a photo of a primate with intact fur and skin,0.6244070942462363,0.2692307692307692,0.42857142857142855
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,a photo of a healthy primate with clear skin,0.6943699731903485,0.07692307692307693,0.0
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,a wildlife photograph of a monkey or ape without skin lesions,0.5697050938337802,0.038461538461538464,0.14285714285714285
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,"a photo of a primate with normal, unbroken skin",0.7094761806558053,0.15384615384615385,0.0
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,a photo of a wild primate in its natural habitat,0.6096617859352444,0.038461538461538464,0.14285714285714285
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,a photo of a healthy animal,0.6078572901629202,0.0,0.0
+bioclip_v1,a wildlife photograph of a primate with a cutaneous lesion,a photo of a primate with intact fur and skin,0.7484532893380079,0.38461538461538464,0.2857142857142857
+bioclip_v1,a photo of an animal with a skin disease,a photo of a healthy primate with clear skin,0.7068467725304186,0.07692307692307693,0.0
+bioclip_v1,a photo of an animal with a skin disease,a wildlife photograph of a monkey or ape without skin lesions,0.6165704268921427,0.07692307692307693,0.2857142857142857
+bioclip_v1,a photo of an animal with a skin disease,"a photo of a primate with normal, unbroken skin",0.7462363373891524,0.2692307692307692,0.14285714285714285
+bioclip_v1,a photo of an animal with a skin disease,a photo of a wild primate in its natural habitat,0.653743039802021,0.19230769230769232,0.0
+bioclip_v1,a photo of an animal with a skin disease,a photo of a healthy animal,0.677768612084966,0.07692307692307693,0.0
+bioclip_v1,a photo of an animal with a skin disease,a photo of a primate with intact fur and skin,0.7340173231594144,0.19230769230769232,0.14285714285714285
+bioclip_v1,a photo of a primate with an infected skin wound,a photo of a healthy primate with clear skin,0.6035265003093421,0.038461538461538464,0.0
+bioclip_v1,a photo of a primate with an infected skin wound,a wildlife photograph of a monkey or ape without skin lesions,0.5157764487523201,0.038461538461538464,0.14285714285714285
+bioclip_v1,a photo of a primate with an infected skin wound,"a photo of a primate with normal, unbroken skin",0.6791090946586925,0.11538461538461539,0.14285714285714285
+bioclip_v1,a photo of a primate with an infected skin wound,a photo of a wild primate in its natural habitat,0.5159311198185192,0.038461538461538464,0.0
+bioclip_v1,a photo of a primate with an infected skin wound,a photo of a healthy animal,0.5392348937925345,0.038461538461538464,0.0
+bioclip_v1,a photo of a primate with an infected skin wound,a photo of a primate with intact fur and skin,0.7054547329346257,0.15384615384615385,0.2857142857142857
